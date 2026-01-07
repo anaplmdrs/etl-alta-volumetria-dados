@@ -1,0 +1,9 @@
+# Ignorar arquivo de credenciais
+.env
+
+# Ignorar pastas virtuais do python
+venv/
+__pycache__/
+
+# Ignorar logs locais
+*.log
